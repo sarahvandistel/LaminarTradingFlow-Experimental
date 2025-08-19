@@ -1,0 +1,2 @@
+/usr/bin/ar qc libimplot.a "CMakeFiles/implot.dir/__/__/_deps/implot_src-src/implot.cpp.o" "CMakeFiles/implot.dir/__/__/_deps/implot_src-src/implot_items.cpp.o" "CMakeFiles/implot.dir/__/__/_deps/implot_src-src/implot_demo.cpp.o"
+/usr/bin/ranlib libimplot.a

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/CMakeFiles/implot_src-populate"
+		},
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/CMakeFiles/implot_src-populate.rule"
+		},
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/CMakeFiles/implot_src-populate-complete.rule"
+		},
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/implot_src-populate-prefix/src/implot_src-populate-stamp/implot_src-populate-build.rule"
+		},
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/implot_src-populate-prefix/src/implot_src-populate-stamp/implot_src-populate-configure.rule"
+		},
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/implot_src-populate-prefix/src/implot_src-populate-stamp/implot_src-populate-download.rule"
+		},
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/implot_src-populate-prefix/src/implot_src-populate-stamp/implot_src-populate-install.rule"
+		},
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/implot_src-populate-prefix/src/implot_src-populate-stamp/implot_src-populate-mkdir.rule"
+		},
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/implot_src-populate-prefix/src/implot_src-populate-stamp/implot_src-populate-patch.rule"
+		},
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/implot_src-populate-prefix/src/implot_src-populate-stamp/implot_src-populate-test.rule"
+		},
+		{
+			"file" : "/home/sarah/Programming/LaminarTradingFlow/build/_deps/implot_src-subbuild/implot_src-populate-prefix/src/implot_src-populate-stamp/implot_src-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"implot_src-populate"
+		],
+		"name" : "implot_src-populate"
+	}
+}
